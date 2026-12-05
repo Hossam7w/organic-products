@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Organic products, IQF & fresh vegetables and fruits, herbs and seeds, pickles, oils and juice, confectionery and food products. Calls & WhatsApp +20 111 670 1084.">
+<meta name="theme-color" content="#174a2c">
+<title>Yosra Hosny · Food Products</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%23174a2c'/%3E%3Cpath d='M7 17c0-6 4-10 10-10 0 6-4 10-10 10z' fill='%23ffc54d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: warm, fresh, trustworthy food supplier.
+   IDEA: a market crate stamp — every product line is a coloured crate label you can pick.
+   PICTURE: a sunlit produce scene on deep leaf green with a rotating "fresh" stamp.
+   COLOUR and TYPE: leaf green field, fresh white, citrus yellow accent; each crate its own produce colour. Young Serif + Figtree.
+   LAYOUT: phone-first: hero + actions, pickable crates that build a WhatsApp order, contact card, sticky action bar. */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf6,#0e1711);--card:light-dark(#ffffff,#16231a);--ink:light-dark(#13241a,#eaf3ec);--soft:light-dark(#53665a,#a7baad);--line:light-dark(#e2e6dc,#26382c);--leaf:#174a2c;--sun:#ffc54d;--wa:#1fa855}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+h1,h2{font-family:'Young Serif',Georgia,serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,6.5vw,38px)}
+.wrap{max-width:820px;margin:0 auto;padding:0 max(5vw,18px)}
+a,button{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--leaf);color:#f3faf4;position:relative;overflow:hidden;padding:26px 0 0}
+.hero::before{content:"";position:absolute;inset:auto -20% -40% -20%;height:70%;background:radial-gradient(closest-side,#2c7a46 0%,transparent 70%);opacity:.7}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;position:relative}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.brand i{width:34px;height:34px;border-radius:50%;background:var(--sun);display:grid;place-items:center}
+.brand i svg{width:18px;height:18px}
+.chip{font-size:13px;font-weight:600;padding:5px 11px;border-radius:999px;border:1px solid #ffffff40;color:#dff0e3;white-space:nowrap}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:8px;align-items:center;position:relative;margin-top:22px}
+@media(max-width:600px){.hgrid{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(36px,9vw,54px)}
+.hero h1 em{font-style:normal;color:var(--sun)}
+.hero .who{margin:14px 0 0;font-size:19px;font-weight:600;color:#f3faf4;display:flex;align-items:center;gap:10px}
+.hero .who::before{content:"";width:26px;height:2px;background:var(--sun);border-radius:2px}
+.hero p{color:#cfe4d5;margin:12px 0 0;max-width:30em}
+.scene{position:relative;aspect-ratio:1/0.82;max-width:420px;width:100%;justify-self:center}
+.scene>svg{width:100%;height:100%;display:block}
+.scene>.stamp{position:absolute;left:0;top:0;width:28%;aspect-ratio:1;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.acts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;position:relative;margin:6px 0 0;padding-bottom:26px}
+.act{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:72px;border-radius:16px;text-decoration:none;font:600 14px Figtree,sans-serif;color:#13241a;background:#fff;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s;box-shadow:0 6px 0 #0d2f1b}
+.act:active{transform:translateY(4px);box-shadow:0 2px 0 #0d2f1b}
+.act svg{width:24px;height:24px}
+.act.wa{background:var(--wa);color:#fff}
+.act.sv{background:var(--sun)}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <div class="brand"><i><svg viewBox="0 0 24 24" fill="#174a2c" aria-hidden="true"><path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14z"/></svg></i>Food Products</div>
+      <span class="chip">Egypt</span>
+    </div>
+    <div class="hgrid">
+      <div>
+        <h1>Fresh from the farm, <em>ready for your business</em></h1>
+        <p class="who">Yosra Hosny</p>
+      </div>
+      <div class="scene" aria-hidden="true">
+        <svg viewBox="0 0 300 246">
+          <ellipse cx="150" cy="230" rx="128" ry="10" fill="#0d3520"/>
+          <rect x="30" y="150" width="240" height="78" rx="10" fill="#b8763a"/>
+          <rect x="30" y="150" width="240" height="12" rx="6" fill="#dc9d5e"/>
+          <rect x="30" y="186" width="240" height="5" fill="#99612f"/>
+          <rect x="112" y="170" width="76" height="34" rx="5" fill="#fbf1de"/>
+          <text x="150" y="192" text-anchor="middle" font-family="Figtree,sans-serif" font-size="12" font-weight="700" fill="#174a2c" letter-spacing="1">FRESH</text>
+          <rect x="218" y="78" width="38" height="78" rx="9" fill="#f5c542"/>
+          <rect x="218" y="78" width="13" height="78" rx="6" fill="#ffe28d" opacity=".7"/>
+          <rect x="228" y="56" width="18" height="26" rx="3" fill="#e3b030"/>
+          <rect x="226" y="50" width="22" height="9" rx="2" fill="#174a2c"/>
+          <rect x="222" y="106" width="30" height="22" rx="3" fill="#fff8e6"/>
+          <path d="M231 117c3-6 9-6 12 0-3 4-9 4-12 0z" fill="#6fae4f"/>
+          <rect x="46" y="98" width="52" height="58" rx="10" fill="#7faa68"/>
+          <rect x="46" y="98" width="17" height="58" rx="8" fill="#a6cb8f" opacity=".85"/>
+          <rect x="42" y="88" width="60" height="14" rx="5" fill="#c0392b"/>
+          <ellipse cx="64" cy="124" rx="5" ry="9" fill="#4f7f3a"/><ellipse cx="80" cy="132" rx="5" ry="9" fill="#4f7f3a"/><ellipse cx="72" cy="142" rx="4" ry="7" fill="#4f7f3a"/>
+          <circle cx="150" cy="118" r="34" fill="#f28c1a"/>
+          <circle cx="150" cy="118" r="27" fill="#ffc35c"/>
+          <g stroke="#f28c1a" stroke-width="2.4"><line x1="150" y1="92" x2="150" y2="144"/><line x1="124" y1="118" x2="176" y2="118"/><line x1="132" y1="100" x2="168" y2="136"/><line x1="168" y1="100" x2="132" y2="136"/></g>
+          <circle cx="150" cy="118" r="4.5" fill="#fff3d9"/>
+          <circle cx="194" cy="138" r="18" fill="#d93f3f"/><circle cx="188" cy="131" r="5.5" fill="#f37d7d" opacity=".8"/>
+          <path d="M194 120c4-7 11-7 14-5-4 1-9 3-14 5z" fill="#3f8a4f"/>
+          <circle cx="110" cy="140" r="15" fill="#69ab4a"/><circle cx="105" cy="134" r="4.5" fill="#a3d681"/>
+          <path d="M139 82c-9-24 4-44 22-48-2 18-6 35-22 48z" fill="#4f9a5c"/>
+          <path d="M139 82c-20-9-33-2-38 9 13 2 27 0 38-9z" fill="#3c7d49"/>
+          <path d="M141 80c3-16 10-27 18-42" stroke="#2c6339" stroke-width="2" fill="none"/>
+          <g fill="#ecd193"><ellipse cx="86" cy="157" rx="3.2" ry="2"/><ellipse cx="95" cy="160" rx="3.2" ry="2"/><ellipse cx="206" cy="160" rx="3.2" ry="2"/><ellipse cx="214" cy="157" rx="3.2" ry="2"/></g>
+        </svg>
+        <svg class="stamp" viewBox="0 0 100 100">
+          <defs><path id="c" d="M50 50m-36 0a36 36 0 1 1 72 0a36 36 0 1 1-72 0"/></defs>
+          <circle cx="50" cy="50" r="48" fill="#ffc54d"/>
+          <text font-family="Figtree,sans-serif" font-size="11.5" font-weight="700" fill="#174a2c" letter-spacing="2.2"><textPath href="#c">ORGANIC • FRESH • NATURAL •</textPath></text>
+          <path d="M40 60c0-12 8-20 20-20 0 12-8 20-20 20z" fill="#174a2c"/>
+        </svg>
+      </div>
+    </div>
+    <nav class="acts" aria-label="Contact actions">
+      <a class="act wa" href="https://wa.me/201116701084" target="_blank" rel="noopener" data-test="wa">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-4.6A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-1 1c-1-.4-1.9-1.3-2.3-2.3l1-1-1-2z"/></svg>WhatsApp</a>
+      <a class="act" href="tel:+201116701084" data-test="call">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call</a>
+      <a class="act" href="mailto:yosrahosny53@gmail.com?subject=Product%20inquiry" data-test="mail">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email</a>
+      <button class="act sv" type="button" id="save">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="8" r="4"/><path d="M3 20c1-4 4-6 7-6s4 .8 5 2"/><path d="M19 14v6M16 17h6"/></svg>Save</button>
+    </nav>
+  </div>
+</header>
+
+<style>
+.prods{padding-block:40px 10px}
+.prods h2{margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:0}
+@media(min-width:680px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.grid li{display:flex}
+.crate{position:relative;width:100%;min-height:196px;text-align:start;border:0;border-radius:24px;padding:12px 14px 16px;background:var(--c);color:#fff;font:inherit;cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;gap:6px;overflow:hidden;box-shadow:inset 0 -6px 0 #00000026;transition:transform .15s,box-shadow .15s}
+.crate::before{content:"";position:absolute;width:150px;height:150px;border-radius:50%;background:#ffffff1a;right:-40px;top:-50px}
+.crate:active{transform:scale(.97)}
+.crate[aria-pressed=true]{box-shadow:inset 0 -6px 0 #00000026,0 0 0 3px var(--bg),0 0 0 6px var(--c)}
+.crate .art{width:100%;height:auto;aspect-ratio:120/96;max-height:118px;position:relative}
+.crate b{font-size:16px;line-height:1.25;position:relative}
+.crate .tick{position:absolute;top:10px;right:10px;width:32px;height:32px;border-radius:50%;background:#ffffff33;color:#fff;display:grid;place-items:center;transition:.15s}
+.crate .tick svg{width:18px;height:18px}
+.crate .tick .t{display:none}
+.crate[aria-pressed=true] .tick{background:#fff;color:var(--c)}
+.crate[aria-pressed=true] .tick .p{display:none}
+.crate[aria-pressed=true] .tick .t{display:inline}
+.order{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:14px;border-radius:18px;background:light-dark(#eef5ef,#14251a);border:1px dashed light-dark(#9cc3a6,#2f5a3c)}
+.order p{margin:0;flex:1 1 220px;font-size:15px;color:var(--soft)}
+.order p strong{color:var(--ink)}
+.go{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border-radius:14px;background:var(--wa);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+.go svg{width:20px;height:20px}
+</style>
+<section class="prods wrap" id="products">
+  <h2>What we supply</h2>
+  <ul class="grid" id="grid">
+    <li><button class="crate" type="button" aria-pressed="false" data-i="0" style="--c:#3f8a4f"><svg class="art" viewBox="0 0 120 96" aria-hidden="true"><circle cx="60" cy="58" r="30" fill="#ffffff22"/><path d="M40 70c0-24 18-40 42-40 0 24-18 40-42 40z" fill="#a8e07a"/><path d="M40 70c0-24 18-40 42-40" fill="none" stroke="#5f9c3e" stroke-width="3"/><path d="M40 70l26-26" stroke="#5f9c3e" stroke-width="3" stroke-linecap="round"/><circle cx="34" cy="40" r="9" fill="#e84a4a"/><circle cx="31" cy="37" r="3" fill="#ff9a9a"/><path d="M34 31c2-5 6-6 8-5-3 1-5 3-8 5z" fill="#3f8a4f"/><rect x="74" y="62" width="22" height="18" rx="9" fill="#ffd23f"/><path d="M85 62v-6" stroke="#6b4a1e" stroke-width="2.5" stroke-linecap="round"/></svg><b>Organic products</b><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path class="p" d="M12 6v12M6 12h12"/><path class="t" d="M5 12l5 5 9-10"/></svg></span></button></li>
+    <li><button class="crate" type="button" aria-pressed="false" data-i="1" style="--c:#2f7fb8"><svg class="art" viewBox="0 0 120 96" aria-hidden="true"><rect x="28" y="30" width="40" height="40" rx="9" fill="#d9f1ff" opacity=".9"/><rect x="34" y="36" width="14" height="10" rx="5" fill="#ffffff"/><circle cx="42" cy="56" r="6" fill="#5cbf4a"/><circle cx="54" cy="52" r="6" fill="#5cbf4a"/><circle cx="50" cy="63" r="5" fill="#ff8a3d"/><path d="M84 34v32M70 42l28 16M98 42L70 58" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round"/><path d="M79 30l5 4 5-4M79 70l5-4 5 4" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M60 78c6-12 18-12 24 0" stroke="#ff7a2e" stroke-width="7" stroke-linecap="round" fill="none"/></svg><b>IQF &amp; fresh vegetables and fruits</b><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path class="p" d="M12 6v12M6 12h12"/><path class="t" d="M5 12l5 5 9-10"/></svg></span></button></li>
+    <li><button class="crate" type="button" aria-pressed="false" data-i="2" style="--c:#6d8430"><svg class="art" viewBox="0 0 120 96" aria-hidden="true"><path d="M60 80V40" stroke="#3d5f1e" stroke-width="3.5" stroke-linecap="round"/><path d="M60 56c-14 0-22-9-22-21 14 0 22 9 22 21z" fill="#b8d96a"/><path d="M60 48c0-14 8-22 22-22 0 14-8 22-22 22z" fill="#d6ef8c"/><path d="M60 66c10 0 16-6 16-15-10 0-16 6-16 15z" fill="#9cc94e"/><g fill="#f4dfae"><ellipse cx="32" cy="76" rx="5" ry="3.2" transform="rotate(-20 32 76)"/><ellipse cx="42" cy="80" rx="5" ry="3.2" transform="rotate(15 42 80)"/><ellipse cx="80" cy="78" rx="5" ry="3.2" transform="rotate(-10 80 78)"/><ellipse cx="90" cy="74" rx="5" ry="3.2" transform="rotate(25 90 74)"/></g></svg><b>Herbs and seeds</b><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path class="p" d="M12 6v12M6 12h12"/><path class="t" d="M5 12l5 5 9-10"/></svg></span></button></li>
+    <li><button class="crate" type="button" aria-pressed="false" data-i="3" style="--c:#4f7d33"><svg class="art" viewBox="0 0 120 96" aria-hidden="true"><rect x="40" y="30" width="40" height="50" rx="10" fill="#e8f5d8" opacity=".95"/><rect x="36" y="22" width="48" height="12" rx="4" fill="#e04b3c"/><rect x="42" y="44" width="36" height="20" rx="4" fill="#fff8e6"/><ellipse cx="52" cy="70" rx="5" ry="9" fill="#5a8a35"/><ellipse cx="66" cy="72" rx="5" ry="9" fill="#4a7a2b"/><circle cx="60" cy="54" r="5" fill="#5a8a35"/><circle cx="58" cy="52" r="1.6" fill="#a9d07d"/><path d="M92 58c4-10 12-12 16-8-6 2-10 6-16 8z" fill="#8fc45f"/><ellipse cx="98" cy="70" rx="6" ry="11" fill="#6fa344" transform="rotate(20 98 70)"/></svg><b>Pickles</b><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path class="p" d="M12 6v12M6 12h12"/><path class="t" d="M5 12l5 5 9-10"/></svg></span></button></li>
+    <li><button class="crate" type="button" aria-pressed="false" data-i="4" style="--c:#d08a14"><svg class="art" viewBox="0 0 120 96" aria-hidden="true"><path d="M36 36h12v10l6 8v30H30V54l6-8z" fill="#fff1b8"/><rect x="34" y="28" width="16" height="8" rx="2" fill="#2f5a2a"/><rect x="30" y="60" width="24" height="16" fill="#e9b52a"/><path d="M38 64c3-4 6-4 8 0-2 3-6 3-8 0z" fill="#6aa34a"/><path d="M68 44h26l-4 40H72z" fill="#ffffff" opacity=".9"/><path d="M70 56h22l-3 28H73z" fill="#ff8f1f"/><circle cx="92" cy="44" r="8" fill="#ffcf3f"/><circle cx="92" cy="44" r="5" fill="#ffe27a"/><path d="M84 30l6 20" stroke="#e24a7a" stroke-width="3" stroke-linecap="round"/></svg><b>Oils and juice</b><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path class="p" d="M12 6v12M6 12h12"/><path class="t" d="M5 12l5 5 9-10"/></svg></span></button></li>
+    <li><button class="crate" type="button" aria-pressed="false" data-i="5" style="--c:#c4506d"><svg class="art" viewBox="0 0 120 96" aria-hidden="true"><path d="M44 52l-14-9v18zM76 52l14-9v18z" fill="#ffd1dc"/><circle cx="60" cy="52" r="16" fill="#ff8fab"/><path d="M50 46c6-4 14-4 20 0" stroke="#ffd1dc" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="40" cy="78" r="11" fill="#c98a4b"/><g fill="#5a3618"><circle cx="36" cy="75" r="2"/><circle cx="43" cy="80" r="2"/><circle cx="41" cy="73" r="1.6"/></g><rect x="68" y="70" width="28" height="14" rx="4" fill="#5a3618"/><path d="M72 70v14M78 70v14M84 70v14M90 70v14" stroke="#7a4c26" stroke-width="2"/></svg><b>Confectionery and food products</b><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path class="p" d="M12 6v12M6 12h12"/><path class="t" d="M5 12l5 5 9-10"/></svg></span></button></li>
+  </ul>
+  <div class="order">
+    <p id="sum"><strong>No products picked yet.</strong> You can still message us directly.</p>
+    <a class="go" id="go" href="https://wa.me/201116701084" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-4.6A8.5 8.5 0 1 1 8 19.6z"/></svg>Send inquiry</a>
+  </div>
+</section>
+
+<style>
+.contact{padding-block:36px 30px}
+.card{margin-top:16px;background:var(--card);border-radius:22px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 10px 30px -22px #0007}
+.row{display:flex;align-items:center;gap:12px;padding:16px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.ri{width:44px;height:44px;flex:none;border-radius:14px;background:light-dark(#e9f3ec,#1d3324);color:var(--leaf);display:grid;place-items:center}
+:root[data-theme=dark] .ri{color:#8fd1a2}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ri{color:#8fd1a2}}
+.ri svg{width:22px;height:22px}
+.txt{flex:1}
+.lbl{font-size:13px;color:var(--soft)}
+.val{font-weight:700;font-size:16.5px;overflow-wrap:anywhere}
+.tags{display:flex;gap:6px;margin-top:5px;flex-wrap:wrap}
+.tags i{font-style:normal;font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:999px;background:light-dark(#e9f3ec,#1d3324)}
+.copy{min-height:44px;min-width:72px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 14px Figtree,sans-serif;cursor:pointer;flex:none}
+footer{text-align:center;font-size:14px;color:var(--soft);padding:6px 0 26px}
+</style>
+<section class="contact wrap" id="contact">
+  <h2>Get in touch</h2>
+  <div class="card">
+    <div class="row">
+      <span class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></span>
+      <div class="txt"><div class="lbl">Phone</div><div class="val" dir="ltr">+20 111 670 1084</div><div class="tags"><i>Calls</i><i>WhatsApp</i></div></div>
+      <button class="copy" type="button" data-copy="+201116701084">Copy</button>
+    </div>
+    <div class="row">
+      <span class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+      <div class="txt"><div class="lbl">Email</div><div class="val">yosrahosny53@gmail.com</div></div>
+      <button class="copy" type="button" data-copy="yosrahosny53@gmail.com">Copy</button>
+    </div>
+  </div>
+</section>
+<footer>Food Products · Egypt</footer>
+
+<style>
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:10px max(4vw,12px) calc(10px + env(safe-area-inset-bottom));background:light-dark(#fbfaf6e8,#0e1711e8);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:grid;grid-template-columns:2fr 1fr;gap:8px;transform:translateY(110%);transition:transform .25s}
+.bar.on{transform:none}
+.bar a{min-height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:700;text-decoration:none}
+.bar .b1{background:var(--wa);color:#fff}.bar .b2{background:var(--leaf);color:#fff}
+.bar svg{width:20px;height:20px}
+.toast{position:fixed;left:50%;bottom:92px;transform:translate(-50%,20px);opacity:0;background:#13241a;color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;font-weight:600;transition:.2s;pointer-events:none;z-index:6;max-width:90vw;width:max-content;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+<div class="bar" id="bar" aria-label="Quick contact">
+  <a class="b1" href="https://wa.me/201116701084" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-4.6A8.5 8.5 0 1 1 8 19.6z"/></svg>Chat on WhatsApp</a>
+  <a class="b2" href="tel:+201116701084"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call</a>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+  const PHONE = '201116701084';
+  const EMAIL = 'yosrahosny53@gmail.com';
+  const S = (d, c = '#fff') => `<svg viewBox="0 0 48 48" fill="none" stroke="${c}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+  const items = [
+    ['Organic products', '#4c9a5b', S('<path d="M10 38c0-16 12-28 28-28 0 16-12 28-28 28z" fill="#ffffff33"/><path d="M10 38l16-16"/>')],
+    ['IQF & fresh vegetables and fruits', '#3b8fc4', S('<path d="M24 6v36M8.4 15l31.2 18M39.6 15L8.4 33"/><path d="M18 8l6 4 6-4M18 40l6-4 6 4"/>')],
+    ['Herbs and seeds', '#7a8f3a', S('<path d="M24 42V18"/><path d="M24 26c-8 0-12-6-12-12 8 0 12 6 12 12zM24 22c0-8 4-14 12-14 0 8-4 14-12 14z" fill="#ffffff33"/>')],
+    ['Pickles', '#5d8a3c', S('<rect x="12" y="14" width="24" height="28" rx="6" fill="#ffffff33"/><path d="M10 8h28v6H10z"/><path d="M20 22v12M28 22v12"/>')],
+    ['Oils and juice', '#d99a1e', S('<path d="M20 6h8v8l4 6v22H16V20l4-6z" fill="#ffffff33"/><path d="M16 28h16"/>')],
+    ['Confectionery and food products', '#cf5f7a', S('<rect x="16" y="14" width="16" height="16" rx="8" fill="#ffffff33"/><path d="M16 22l-9-5v10zM32 22l9-5v10z"/>')]
+  ];
+  const esc = (s) => s.replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const tick = '<svg viewBox="0 0 24 24" fill="none" stroke="#174a2c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>';
+  const grid = document.getElementById('grid');
+
+  const picked = new Set();
+  const sum = document.getElementById('sum');
+  const go = document.getElementById('go');
+  const update = () => {
+    const names = [...picked].sort().map((i) => items[i][0]);
+    let msg = 'Hello, I would like to ask about your products';
+    if (names.length) {
+      msg += ':\n' + names.map((n) => '- ' + n).join('\n');
+      sum.innerHTML = `<strong>${names.length} picked:</strong> ${esc(names.join(', '))}`;
+    } else {
+      msg += '.';
+      sum.innerHTML = '<strong>No products picked yet.</strong> You can still message us directly.';
+    }
+    go.href = `https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}`;
+  };
+  grid.addEventListener('click', (e) => {
+    const b = e.target.closest('.crate');
+    if (!b) return;
+    const i = +b.dataset.i;
+    picked.has(i) ? picked.delete(i) : picked.add(i);
+    b.setAttribute('aria-pressed', picked.has(i));
+    update();
+  });
+  update();
+
+  const toast = document.getElementById('toast');
+  let tt;
+  const say = (m) => { toast.textContent = m; toast.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('on'), 1800); };
+
+  const copyText = async (t) => {
+    try { await navigator.clipboard.writeText(t); return true; }
+    catch (e) {
+      const a = document.createElement('textarea'); a.value = t; a.setAttribute('readonly', ''); a.style.position = 'fixed'; a.style.opacity = '0';
+      document.body.appendChild(a); a.select();
+      let ok = false; try { ok = document.execCommand('copy'); } catch (_) {}
+      a.remove(); return ok;
+    }
+  };
+  document.querySelectorAll('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
+    const ok = await copyText(b.dataset.copy);
+    b.textContent = ok ? 'Copied' : 'Copy';
+    say(ok ? 'Copied: ' + b.dataset.copy : 'Press and hold the text to copy it');
+    setTimeout(() => { b.textContent = 'Copy'; }, 1600);
+  }));
+
+  document.getElementById('save').addEventListener('click', () => {
+    const v = ['BEGIN:VCARD', 'VERSION:3.0', 'N:Hosny;Yosra;;;', 'FN:Yosra Hosny', 'ORG:Food Products',
+      'TEL;TYPE=CELL,VOICE:+' + PHONE, 'EMAIL;TYPE=INTERNET:' + EMAIL, 'URL:' + location.href.split('#')[0],
+      'NOTE:Calls & WhatsApp. ' + items.map((x) => x[0]).join('\\, '), 'END:VCARD'].join('\r\n');
+    const url = URL.createObjectURL(new Blob([v], { type: 'text/vcard;charset=utf-8' }));
+    const a = document.createElement('a'); a.href = url; a.download = 'yosra-hosny.vcf';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 4000);
+    say('Contact file downloaded — open it to save');
+  });
+
+  const isPhone = matchMedia('(pointer:coarse)').matches || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  document.querySelectorAll('a[href^="tel:"]').forEach((a) => a.addEventListener('click', async (e) => {
+    if (isPhone) return;
+    e.preventDefault();
+    await copyText('+' + PHONE);
+    say('Number copied: +20 111 670 1084 — call it from your phone');
+  }));
+  const gmail = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(EMAIL) + '&su=' + encodeURIComponent('Product inquiry');
+  document.querySelectorAll('a[href^="mailto:"]').forEach((a) => a.addEventListener('click', (e) => {
+    if (isPhone) return;
+    e.preventDefault();
+    window.open(gmail, '_blank', 'noopener');
+    copyText(EMAIL);
+    say('Opening Gmail — email also copied');
+  }));
+
+  const bar = document.getElementById('bar');
+  const acts = document.querySelector('.acts');
+  new IntersectionObserver(([e]) => bar.classList.toggle('on', !e.isIntersecting)).observe(acts);
+}
+</script>
+</body>
+</html>
